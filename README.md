@@ -10,7 +10,7 @@
 | **Docente** | Prof. Tiago Teixeira |
 | **Estudante** | Gonçalo Lopes Fernandes |
 | **Número de Aluno** | 2022148 |
-| **Nota Final** | ⏳ Pendente (publicação prevista: junho 2026) |
+| **Nota Final** | 16 valores ✅ 
 
 ---
 
